@@ -1,0 +1,24 @@
+MESSAGE 1:
+ - Tool used : chatGPT
+
+ - Original prompt : "write me an email for my boss"
+
+ - Result : Found the prompt vague and asked me for details. Then suggested a prompt with an example about requesting leave to make it clear, without thinking about my situation or my role.
+
+ - Improved prompt : "I'm a Project Manager at Lumio, specializing in lamps and light fittings. and I'm currently in charge of launching the AUBE lamp collection for Bazar Betelgeuse's stores,
+The launch is scheduled in 6 weeks, but nothing is going to plan across design, production, logistics, and marketing departments. At the same time our company is moving its headquarters from Light City to Magrathea in 5 weeks, and I have decided to move with my family. Write a professional and concise email to my manager, Marek, asking for:
+ 1. clarification about the relocation arrangements
+ 2. the exact moving date/Time and schedule
+ 3. what employees need to prepare
+ 4. which relocation expenses the company will cover, and whether accommodation or transportation support will be provided."
+
+ - Result : The email has been rewritten to be more formal, incorporating the specific objectives which I inquired about. The tool did not require any additional details, but it did include a suggestion at the end, in case I might want to draft the email differently.
+
+ - what made the difference : When the AI was provided with a general prompt, it responded in general and asked questions to gather details that could improve the outcome.
+In contrast, when given a clear and detailed prompt, it produced a professional email resulting in a more organized output that was better aligned with the intended goal.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+MESSAGE 2:
+ - Tool used : chatGPT
+ 
+ - Original prompt : 
