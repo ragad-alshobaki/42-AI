@@ -32,3 +32,15 @@ MESSAGE 2:
  - what made the difference : Initially, he presented me with various options without focusing on specific ingredients or the equipment required; these were just a suggestions. When improve the prompt, proposed a single dish that could be prepared using appropriate ingredients, equipment, and time.
  
  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+MESSAGE 3:
+ - Tool used : chatGPT
+ 
+ - Original prompt : "explain pensions"
+ 
+ - Result : Provide links that explain pensions  in general, how it works, its various types, its definition, an example clarifinig how it is calculated, and its importance, then spicify obut it in Jordan
+ 
+ - Improved prompt : "I am a Project Manager at Lumio, living with my partner and two children aged 9 and 6. My 9-year-old child asked me why their grandmother does not work anymore. Explain the concept of pensions in simple language suitable for a 9-year-old child. Use a relatable everyday example or analogy, keep the explanation short and friendly, and avoid complicated financial terms."
+ 
+ - Result : Explain it in a simple way, suitable for a 9-year-old, using a story format that follows the sequence of what happened during one’s working till to a retirement pension without including any complex concepts.
+ 
+ - what made the difference : Specifying the child's age, the reason for the question, and the desired language and style helped the AI provide an age-appropriate explanation instead of a technical one.
