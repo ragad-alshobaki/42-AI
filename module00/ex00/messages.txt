@@ -21,4 +21,14 @@ In contrast, when given a clear and detailed prompt, it produced a professional 
 MESSAGE 2:
  - Tool used : chatGPT
  
- - Original prompt : 
+ - Original prompt : "dinner idea"
+ 
+ - Result: Provided me with links to recipes websites, suggested a dish, listed the ingredients and preparation method, and explained why he chose this particular dish.
+ 
+ - Improved prompt : "I am a Project Manager at Lumio, living with my partner and two children aged 9 and 6. We are preparing to move from Light City to Magrathea in 5 weeks, so many kitchen items are already packed. My friend Sam is coming for dinner in 3 days, and she is allergic to nuts. My friend Sam is coming for dinner in 3 days, and she is allergic to nuts. Suggest a quick, suitable & family-friendly meal for five people(my household of 4 plus Sam), including the ingredients, preparation steps, and estimated cooking time. Keep the instructions clear and practical."
+ 
+ - Result : Suggest for a dish that is quick to prepare, requires minimal equipment, contains no nuts, and takes no more than 40 minutes to make. The preparation method is detailed step-by-step, and the cookware used is easy to clean.
+ 
+ - what made the difference : Initially, he presented me with various options without focusing on specific ingredients or the equipment required; these were just a suggestions. When improve the prompt, proposed a single dish that could be prepared using appropriate ingredients, equipment, and time.
+ 
+ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
