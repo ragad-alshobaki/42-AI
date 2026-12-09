@@ -1,0 +1,33 @@
+1- What notice period does the lease require?
+
+The lease requires a three-month notice period under Article 6.1. However, Article L-212 of the Housing Code establishes the same general rule, while Article L-213 provides exceptions allowing the notice period to be reduced to one month. Therefore, the three-month period is the standard rule, but it is not necessarily the period applicable to my situation.
+     
+2- Are you entitled to a reduced notice period? For what reason(s)? Quote the article of the Housing Code that provides for it.
+
+Yes. I am entitled to a reduced one-month notice period under Article L-213, paragraph 2.
+This article states:
+"The notice period is reduced to one month in the following cases:
+2° the tenant gets a first job, is relocated by their employer, loses their job, or finds a new job after losing one."
+In my situation, Lumio is relocating its headquarters from Light City to Magrathea, and I have decided to relocate with my family.
+This professional relocation provides grounds for requesting the reduced notice period, provided I can document the relocation and its connection to my employment.
+There is also a possible additional ground under Article L-213, paragraph 1: Light City is listed as a high-demand rental area in the appendix to the Housing Code.
+Therefore, if my rented flat is located in Light City, I may also qualify for the reduced notice period on that basis.
+Important requirement: Under Article L-213, I must mention the reason for requesting the reduced notice period in my notice letter and provide supporting evidence when sending it.
+
+3- If you send your letter today, from when, at the earliest, will you be able to leave the flat without paying extra rent? Is it compatible with your move in 5 weeks?
+
+Under Article L-214, the notice period starts on the day the landlord receives the notice letter, not the day I send it. Since I qualify for the reduced one-month notice period, my earliest departure date would be one month after the landlord receives my notice letter.
+For example, if the landlord receives the letter today, 9 December, the notice period would end on 9 January.
+Article L-215 also states:
+"The tenant only owes rent and charges for the duration of the notice period, unless the home is occupied before the end of the notice period by a new tenant, with the landlord's agreement."
+Is it compatible with my move?
+Yes. My planned relocation is in five weeks, while my reduced notice period is only one month. Therefore, I can end my tenancy before the planned move and avoid paying rent beyond the notice period, provided the notice is received in time and the legal requirements are fulfilled.
+
+4- Does the lease contain clauses forbidden by the Housing Code? Which ones, and under which article?
+
+Yes. The tenancy agreement contains four clauses that are forbidden under Article L-220 of the Housing Code of the Galactic Union:
+1. **Article 4.1 – Method of payment:** It requires the tenant to pay rent exclusively by direct debit, which is forbidden under Article L-220(a).
+2. **Article 4.2 – Late payment:** It imposes a penalty of 10% of the rent for each week of delay. Penalties or fines for late payment are forbidden under Article L-220(b).
+3. **Article 7.3 – Insurance:** It requires the tenant to purchase insurance exclusively from VOGON INSURANCE, an insurer chosen by the landlord. This is forbidden under Article L-220(d).
+4. **Article 7.5 – Pets:** It completely prohibits keeping pets in the home. This is forbidden under Article L-220(c), which only allows restrictions on species classified as dangerous.
+According to Article L-220, all these clauses are deemed unwritten and have no legal effect. However, the rest of the tenancy agreement remains valid.
