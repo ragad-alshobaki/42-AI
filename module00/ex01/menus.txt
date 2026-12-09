@@ -1,0 +1,43 @@
+1. FOOD SPOTTED IN THE FRIDGE:
+    - Dairy: Several yogurts, cream cheese, other cheese spreads, milk, almond milk.
+    - Produce: strawberries, Leafy greens/lettuce, grated carrots, tomatoes, grapes, apples, pears, orange, carrots, bell peppers, and other fruits.
+    - Prepared/packed foods: packaged meat, packaged sandwiches/bread, prepared salad, pickles.
+    - Door items: eggs, mustard, ketchup, mayonnaise, sauces, orange juice, cola, bottled water and sparkling water.
+    
+2. DINNERS FOR THE NEXT 5 DAYS:
+    |Day  |Dish                                                       |People |Fridge items used                                    |Preparation time|
+    |-----|-----------------------------------------------------------|-------|-----------------------------------------------------|----------------|
+    |Day 1|Tomato and beef pasta with side salad                      |4      |Packaged meat, tomatoes, lettuce, cheese             |25 min          |
+    |Day 2|Chicken-and-vegetable wraps with yogurt sauce              |4      |Lettuce, carrots, tomatoes, yogurt, mustard          |25 min          |
+    |Day 3|Nut-free baked/ pan-cooked chicken, rice and chopped salad |5      |Lettuce, carrots, tomatoes, yogurt, mustard          |30 min          |
+    |Day 4|Vegetable omelette with cheese and salad                   |4      |Eggs, bell peppers, tomatoes, cheese, lettuce        |20 min          |
+    |Day 5|Quick meat-and-pepper skillet with rice                    |4      |Packaged meat, bell peppers, tomatoes                |25 min          |
+
+3. SHOPPING LIST
+    - Aisle: Meat & poultry:
+    |Item                           |Estimated price(JOD)|
+    |-------------------------------|--------------------|
+    |Chicken breast, about 1 kg     |5.50                |
+    |Beef mince, about 500 g        |4.00                |
+    
+    - Aisle: Dry goods & grains:
+    |Item                           |Estimated price(JOD)|
+    |-------------------------------|--------------------|
+    |Pasta, 500 g                   |0.75                |
+    |Rice, 1 kg                     |1.50                |
+    |Tortilla wraps, pack           |1.50                |
+    
+    - Aisle: Produce:
+    |Item                           |Estimated price(JOD)|
+    |-------------------------------|--------------------|
+    |Onions, 1 kg                   |0.75                |
+    |Garlic, 1 bulb                 |0.25                |
+    |Cucumbers, 1 kg                |1.00                |
+    |Lemons, 3                      |0.75                |
+    
+    - Aisle: Dairy:
+    |Item                           |Estimated price(JOD)|
+    |-------------------------------|--------------------|
+    |Shredded/ grated cheese, 200 g |1.75                |
+    
+   Total: 17.75 JOD (estimated; comfortably below the 60 JOD limit)
