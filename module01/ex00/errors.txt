@@ -12,7 +12,8 @@ MISTAKE 2
  - What the portal says (section §3):
     It is for families with "at least 3 dependent children", the youngest born less than 2 years ago (or expected), and it is subject to income conditions. With 2 children aged 9 and 6, I am not eligible.
  - How I found out:
-    I compared the AI's claim with section §3 and checked the number of children and the age of the youngest against my own situation. =========================================================================================================================
+    I compared the AI's claim with section §3 and checked the number of children and the age of the youngest against my own situation.
+=========================================================================================================================
 MISTAKE 3
  - What the AI says:
     A "Family Mobility" tax credit exists, equal to 25% of moving costs, capped at €2,000, declared in box 7MF of the tax return.
